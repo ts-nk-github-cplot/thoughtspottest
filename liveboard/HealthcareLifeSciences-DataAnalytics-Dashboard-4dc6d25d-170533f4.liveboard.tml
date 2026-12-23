@@ -1,0 +1,1123 @@
+obj_id: HealthcareLifeSciences-DataAnalytics-Dashboard-4dc6d25d-170533f4
+liveboard:
+  name: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d
+  description: Data & Analytics analytics for Healthcare & Life Sciences
+  visualizations:
+  - id: Viz_1
+    viz_guid: 2865bd33-39ea-4313-85e5-fecaa0650e97
+    note_tile:
+      html_parsed_string: "<h2>Healthcare & Life Sciences — Data & Analytics</h2><p>Tracks Job Success Rate, Data Quality Score, Processing Time Sec and SLA Adherence across Pipeline Type, Team and Environment. KPIs at the top show live monthly trendlines. Scroll to explore time trends, dimensional breakdowns, operational health, and segment analysis.</p>"
+    obj_id: note_tile-2865bd33
+  - id: Viz_2
+    answer:
+      name: Job Success Rate
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Job Success Rate]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total Job Success Rate
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Job Success Rate
+          show_headline: false
+        ordered_column_ids:
+        - Total Job Success Rate
+        - Month(Date)
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total Job Success Rate
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 2489469c-5e9e-4bb5-9ec6-907e35711af3
+    obj_id: JobSuccessRate-2489469c
+  - id: Viz_3
+    answer:
+      name: Data Quality Score
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Data Quality Score]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total Data Quality Score
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Data Quality Score
+          show_headline: false
+        ordered_column_ids:
+        - Total Data Quality Score
+        - Month(Date)
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total Data Quality Score
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Data Quality Score
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 77934617-1f7b-48a1-9799-b6ff76660e2f
+    obj_id: DataQualityScore-77934617
+  - id: Viz_4
+    answer:
+      name: Processing Time Sec
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Processing Time Sec]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total Processing Time Sec
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Processing Time Sec
+          show_headline: false
+        ordered_column_ids:
+        - Total Processing Time Sec
+        - Month(Date)
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total Processing Time Sec
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Processing Time Sec
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 5dd17c9c-7632-4652-aa26-85d49941414f
+    obj_id: ProcessingTimeSec-5dd17c9c
+  - id: Viz_5
+    answer:
+      name: SLA Adherence
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [SLA Adherence]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total SLA Adherence
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total SLA Adherence
+          show_headline: false
+        ordered_column_ids:
+        - Total SLA Adherence
+        - Month(Date)
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total SLA Adherence
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total SLA Adherence
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: f7b67855-9a0b-44c4-a65b-f46e80cf196c
+    obj_id: SLAAdherence-f7b67855
+  - id: Viz_6
+    answer:
+      name: Job Success Rate Monthly Trend
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Job Success Rate]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total Job Success Rate
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Job Success Rate
+          show_headline: false
+        ordered_column_ids:
+        - Month(Date)
+        - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: LINE
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total Job Success Rate
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 8bad374b-1a67-4d1d-ab71-6bebdb1ea343
+    obj_id: JobSuccessRateMonthlyTrend-8bad374b
+  - id: Viz_7
+    answer:
+      name: Job Success Rate by Pipeline Type
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Pipeline Type] [Job Success Rate]"
+      answer_columns:
+      - name: Pipeline Type
+      - name: Total Job Success Rate
+      table:
+        table_columns:
+        - column_id: Pipeline Type
+          show_headline: false
+        - column_id: Total Job Success Rate
+          show_headline: false
+        ordered_column_ids:
+        - Pipeline Type
+        - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: COLUMN
+        chart_columns:
+        - column_id: Pipeline Type
+        - column_id: Total Job Success Rate
+        axis_configs:
+        - x:
+          - Pipeline Type
+          "y":
+          - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {},\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Pipeline Type\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Total Job Success Rate\",\"columnProperty\": {\"dataLabels\": true}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 7c3af532-f461-4cb1-8f97-73a8b1557723
+    obj_id: JobSuccessRatebyPipelineType-7c3af532
+  - id: Viz_8
+    answer:
+      name: Data Quality Score Trend
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Data Quality Score]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total Data Quality Score
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Data Quality Score
+          show_headline: false
+        ordered_column_ids:
+        - Month(Date)
+        - Total Data Quality Score
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: AREA
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total Data Quality Score
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Data Quality Score
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: ade13038-1868-4676-b49f-c59abcaaea81
+    obj_id: DataQualityScoreTrend-ade13038
+  - id: Viz_9
+    answer:
+      name: Data Quality Score by Pipeline Type
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Pipeline Type] [Data Quality Score]"
+      answer_columns:
+      - name: Pipeline Type
+      - name: Total Data Quality Score
+      table:
+        table_columns:
+        - column_id: Pipeline Type
+          show_headline: false
+        - column_id: Total Data Quality Score
+          show_headline: false
+        ordered_column_ids:
+        - Pipeline Type
+        - Total Data Quality Score
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Pipeline Type
+        - column_id: Total Data Quality Score
+        axis_configs:
+        - x:
+          - Pipeline Type
+          "y":
+          - Total Data Quality Score
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {},\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Pipeline Type\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Total Data Quality Score\",\"columnProperty\": {\"dataLabels\": true}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 5064be01-7917-498f-8db2-711c86f64592
+    obj_id: DataQualityScorebyPipelineType-5064be01
+  - id: Viz_10
+    answer:
+      name: Job Success Rate Contribution by Team
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Team] [Job Success Rate]"
+      answer_columns:
+      - name: Team
+      - name: Total Job Success Rate
+      table:
+        table_columns:
+        - column_id: Team
+          show_headline: false
+        - column_id: Total Job Success Rate
+          show_headline: false
+        ordered_column_ids:
+        - Team
+        - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: WATERFALL
+        chart_columns:
+        - column_id: Team
+        - column_id: Total Job Success Rate
+        axis_configs:
+        - x:
+          - Team
+          "y":
+          - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {},\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Total Job Success Rate\",\"columnProperty\": {\"dataLabels\": true}}]}"
+      display_mode: CHART_MODE
+    viz_guid: bc7f5aaf-6249-478e-807b-2945512af449
+    obj_id: JobSuccessRateContributionbyTeam-bc7f5aaf
+  - id: Viz_11
+    answer:
+      name: Processing Time Sec by Team Over Time
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Team] [Processing Time Sec]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Team
+      - name: Total Processing Time Sec
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Team
+          show_headline: false
+        - column_id: Total Processing Time Sec
+          show_headline: false
+        ordered_column_ids:
+        - Month(Date)
+        - Team
+        - Total Processing Time Sec
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: STACKED_AREA
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Team
+        - column_id: Total Processing Time Sec
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Processing Time Sec
+          color:
+          - Team
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: fe181132-50f2-4c6b-a101-10dee15b5d15
+    obj_id: ProcessingTimeSecbyTeamOverTime-fe181132
+  - id: Viz_12
+    answer:
+      name: Data Quality Score Distribution by Team
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Team] [Data Quality Score]"
+      answer_columns:
+      - name: Team
+      - name: Total Data Quality Score
+      table:
+        table_columns:
+        - column_id: Team
+          show_headline: false
+        - column_id: Total Data Quality Score
+          show_headline: false
+        ordered_column_ids:
+        - Team
+        - Total Data Quality Score
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: PIE
+        chart_columns:
+        - column_id: Team
+        - column_id: Total Data Quality Score
+        axis_configs:
+        - x:
+          - Team
+          "y":
+          - Total Data Quality Score
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {},\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Total Data Quality Score\",\"columnProperty\": {\"dataLabels\": true}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 9b910239-ddc2-476b-a2e0-2fb290d4a2c2
+    obj_id: DataQualityScoreDistributionbyTeam-9b910239
+  - id: Viz_13
+    answer:
+      name: Job Success Rate by Pipeline Type & Team
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Pipeline Type] [Team] [Job Success Rate]"
+      answer_columns:
+      - name: Pipeline Type
+      - name: Team
+      - name: Total Job Success Rate
+      table:
+        table_columns:
+        - column_id: Pipeline Type
+          show_headline: false
+        - column_id: Team
+          show_headline: false
+        - column_id: Total Job Success Rate
+          show_headline: false
+        ordered_column_ids:
+        - Pipeline Type
+        - Team
+        - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: STACKED_COLUMN
+        chart_columns:
+        - column_id: Pipeline Type
+        - column_id: Team
+        - column_id: Total Job Success Rate
+        axis_configs:
+        - x:
+          - Pipeline Type
+          "y":
+          - Total Job Success Rate
+          color:
+          - Team
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: e3f7053c-fe02-453e-81f2-b4015ede776f
+    obj_id: JobSuccessRatebyPipelineTypeTeam-e3f7053c
+  - id: Viz_14
+    answer:
+      name: Data Quality Score by Team & Pipeline Type
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Team] [Pipeline Type] [Data Quality Score]"
+      answer_columns:
+      - name: Pipeline Type
+      - name: Team
+      - name: Total Data Quality Score
+      table:
+        table_columns:
+        - column_id: Pipeline Type
+          show_headline: false
+        - column_id: Team
+          show_headline: false
+        - column_id: Total Data Quality Score
+          show_headline: false
+        ordered_column_ids:
+        - Team
+        - Pipeline Type
+        - Total Data Quality Score
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: STACKED_BAR
+        chart_columns:
+        - column_id: Pipeline Type
+        - column_id: Team
+        - column_id: Total Data Quality Score
+        axis_configs:
+        - x:
+          - Team
+          "y":
+          - Total Data Quality Score
+          color:
+          - Pipeline Type
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: a5765dca-469e-4f09-9261-97d268761380
+    obj_id: DataQualityScorebyTeamPipelineType-a5765dca
+  - id: Viz_15
+    answer:
+      name: SLA Adherence by Pipeline Type
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Pipeline Type] [SLA Adherence]"
+      answer_columns:
+      - name: Pipeline Type
+      - name: Total SLA Adherence
+      table:
+        table_columns:
+        - column_id: Pipeline Type
+          show_headline: false
+        - column_id: Total SLA Adherence
+          show_headline: false
+        ordered_column_ids:
+        - Pipeline Type
+        - Total SLA Adherence
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: COLUMN
+        chart_columns:
+        - column_id: Pipeline Type
+        - column_id: Total SLA Adherence
+        axis_configs:
+        - x:
+          - Pipeline Type
+          "y":
+          - Total SLA Adherence
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {},\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Pipeline Type\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Total SLA Adherence\",\"columnProperty\": {\"dataLabels\": true}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 00982b38-5756-4fe5-b7a8-429e9e5fd9e3
+    obj_id: SLAAdherencebyPipelineType-00982b38
+  - id: Viz_16
+    answer:
+      name: Query Latency ms Monthly Trend
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Query Latency ms]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total Query Latency ms
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Query Latency ms
+          show_headline: false
+        ordered_column_ids:
+        - Month(Date)
+        - Total Query Latency ms
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: LINE
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total Query Latency ms
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Query Latency ms
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 94c1986c-b6ee-44d0-94ab-88c8f430110c
+    obj_id: QueryLatencymsMonthlyTrend-94c1986c
+  - id: Viz_17
+    answer:
+      name: Job Success Rate by Environment
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Environment] [Job Success Rate]"
+      answer_columns:
+      - name: Environment
+      - name: Total Job Success Rate
+      table:
+        table_columns:
+        - column_id: Environment
+          show_headline: false
+        - column_id: Total Job Success Rate
+          show_headline: false
+        ordered_column_ids:
+        - Environment
+        - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: FUNNEL
+        chart_columns:
+        - column_id: Environment
+        - column_id: Total Job Success Rate
+        axis_configs:
+        - x:
+          - Environment
+          "y":
+          - Total Job Success Rate
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {},\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Environment\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Total Job Success Rate\",\"columnProperty\": {\"dataLabels\": true}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 6a2731d2-425a-4bd8-9920-db78bb9e935f
+    obj_id: JobSuccessRatebyEnvironment-6a2731d2
+  - id: Viz_18
+    answer:
+      name: Error Count by Team
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Team] [Error Count]"
+      answer_columns:
+      - name: Team
+      - name: Total Error Count
+      table:
+        table_columns:
+        - column_id: Team
+          show_headline: false
+        - column_id: Total Error Count
+          show_headline: false
+        ordered_column_ids:
+        - Team
+        - Total Error Count
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: BAR
+        chart_columns:
+        - column_id: Team
+        - column_id: Total Error Count
+        axis_configs:
+        - x:
+          - Team
+          "y":
+          - Total Error Count
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {},\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Total Error Count\",\"columnProperty\": {\"dataLabels\": true}}]}"
+      display_mode: CHART_MODE
+    viz_guid: a41db782-cda5-42d0-8481-aa18e486654a
+    obj_id: ErrorCountbyTeam-a41db782
+  - id: Viz_19
+    answer:
+      name: Processing Time Sec by Environment Over Time
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Environment] [Processing Time Sec]"
+      answer_columns:
+      - name: Environment
+      - name: Month(Date)
+      - name: Total Processing Time Sec
+      table:
+        table_columns:
+        - column_id: Environment
+          show_headline: false
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Processing Time Sec
+          show_headline: false
+        ordered_column_ids:
+        - Month(Date)
+        - Environment
+        - Total Processing Time Sec
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: STACKED_AREA
+        chart_columns:
+        - column_id: Environment
+        - column_id: Month(Date)
+        - column_id: Total Processing Time Sec
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Processing Time Sec
+          color:
+          - Environment
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 1a3bdb52-9a13-4180-9930-17cf64d770c8
+    obj_id: ProcessingTimeSecbyEnvironmentOverTime-1a3bdb52
+  - id: Viz_20
+    answer:
+      name: Pipeline Runs Trend
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Pipeline Runs]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total Pipeline Runs
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Pipeline Runs
+          show_headline: false
+        ordered_column_ids:
+        - Month(Date)
+        - Total Pipeline Runs
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: AREA
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total Pipeline Runs
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Pipeline Runs
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 93960261-cc34-490e-9d8e-433e349b4900
+    obj_id: PipelineRunsTrend-93960261
+  - id: Viz_21
+    answer:
+      name: SLA Adherence by Environment & Team
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Environment] [Team] [SLA Adherence]"
+      answer_columns:
+      - name: Environment
+      - name: Team
+      - name: Total SLA Adherence
+      table:
+        table_columns:
+        - column_id: Environment
+          show_headline: false
+        - column_id: Team
+          show_headline: false
+        - column_id: Total SLA Adherence
+          show_headline: false
+        ordered_column_ids:
+        - Environment
+        - Team
+        - Total SLA Adherence
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: STACKED_COLUMN
+        chart_columns:
+        - column_id: Environment
+        - column_id: Team
+        - column_id: Total SLA Adherence
+        axis_configs:
+        - x:
+          - Environment
+          "y":
+          - Total SLA Adherence
+          color:
+          - Team
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 2c93dbd4-354a-4ce4-a883-65a47b0aca57
+    obj_id: SLAAdherencebyEnvironmentTeam-2c93dbd4
+  - id: Viz_22
+    answer:
+      name: Query Latency ms vs Error Count
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Date] [Date].monthly [Query Latency ms] [Error Count]"
+      answer_columns:
+      - name: Month(Date)
+      - name: Total Error Count
+      - name: Total Query Latency ms
+      table:
+        table_columns:
+        - column_id: Month(Date)
+          show_headline: false
+        - column_id: Total Error Count
+          show_headline: false
+        - column_id: Total Query Latency ms
+          show_headline: false
+        ordered_column_ids:
+        - Month(Date)
+        - Total Query Latency ms
+        - Total Error Count
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: LINE_COLUMN
+        chart_columns:
+        - column_id: Month(Date)
+        - column_id: Total Error Count
+        - column_id: Total Query Latency ms
+        axis_configs:
+        - x:
+          - Month(Date)
+          "y":
+          - Total Query Latency ms
+          - Total Error Count
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {}}}"
+      display_mode: CHART_MODE
+    viz_guid: 08adeb79-9cea-4ab5-9562-905468195dc6
+    obj_id: QueryLatencymsvsErrorCount-08adeb79
+  - id: Viz_23
+    answer:
+      name: Data Volume GB by Environment
+      tables:
+      - id: healthcare_life_sciences_data_and_analytics_worksheet
+        name: healthcare_life_sciences_data_and_analytics_worksheet
+        obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+      search_query: "[Environment] [Data Volume GB]"
+      answer_columns:
+      - name: Environment
+      - name: Total Data Volume GB
+      table:
+        table_columns:
+        - column_id: Environment
+          show_headline: false
+        - column_id: Total Data Volume GB
+          show_headline: false
+        ordered_column_ids:
+        - Environment
+        - Total Data Volume GB
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\"}"
+      chart:
+        type: COLUMN
+        chart_columns:
+        - column_id: Environment
+        - column_id: Total Data Volume GB
+        axis_configs:
+        - x:
+          - Environment
+          "y":
+          - Total Data Volume GB
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"responsiveLayoutPreference\": \"AUTO_ON\",\"chartSpecific\": {},\"allLabels\": true},\"columnProperties\": [{\"columnId\": \"Environment\",\"columnProperty\": {\"dataLabels\": true}},{\"columnId\": \"Total Data Volume GB\",\"columnProperty\": {\"dataLabels\": true}}]}"
+      display_mode: CHART_MODE
+    viz_guid: 93fc95af-272b-4f07-8cab-030c678e1bd8
+    obj_id: DataVolumeGBbyEnvironment-93fc95af
+  groups:
+  - id: Group_1
+    name: Key Performance Indicators
+    description: "Job Success Rate, Data Quality Score, Processing Time Sec"
+    visualizations:
+    - Viz_2
+    - Viz_3
+    - Viz_4
+    - Viz_5
+    group_guid: 92a919dc-b889-4de0-b77c-086ddbab25cf
+  - id: Group_2
+    name: Trend Analysis
+    description: "Job Success Rate, Data Quality Score, Processing Time Sec by Team"
+    visualizations:
+    - Viz_6
+    - Viz_8
+    - Viz_11
+    group_guid: a61d6e09-0dc9-4365-9f1a-815432b1f104
+  - id: Group_3
+    name: Performance by Pipeline Type & Team
+    description: "Job Success Rate, Data Quality Score by Pipeline Type & Team"
+    visualizations:
+    - Viz_7
+    - Viz_9
+    - Viz_10
+    group_guid: d0bd5528-6e8e-4a6b-a9d2-c484262b2aa6
+  - id: Group_4
+    name: Multi-Dimensional Breakdown
+    description: "Data Quality Score, Job Success Rate by Team & Pipeline Type"
+    visualizations:
+    - Viz_12
+    - Viz_13
+    - Viz_14
+    group_guid: 7d6d2345-ddad-4b8e-8907-f2fbd795bab5
+  - id: Group_5
+    name: Operational Health
+    description: "SLA Adherence, Query Latency ms, Pipeline Runs by Pipeline Type & Team"
+    visualizations:
+    - Viz_15
+    - Viz_16
+    - Viz_20
+    - Viz_18
+    group_guid: 2d199302-306a-4a48-ad58-c75bf7823d22
+  - id: Group_6
+    name: Environment Analysis
+    description: "Job Success Rate, Processing Time Sec, SLA Adherence by Environment & Team"
+    visualizations:
+    - Viz_17
+    - Viz_19
+    - Viz_21
+    - Viz_22
+    - Viz_23
+    group_guid: 00d0acf9-df29-4451-b7d6-d15439f0e608
+  layout:
+    tiles:
+    - visualization_id: Viz_1
+      x: 0
+      "y": 0
+      height: 5
+      width: 3
+    - visualization_id: Group_1
+      x: 3
+      "y": 0
+      height: 5
+      width: 9
+    - visualization_id: Group_2
+      x: 0
+      "y": 5
+      height: 8
+      width: 6
+    - visualization_id: Group_3
+      x: 6
+      "y": 5
+      height: 8
+      width: 6
+    - visualization_id: Group_4
+      x: 0
+      "y": 13
+      height: 8
+      width: 12
+    - visualization_id: Group_5
+      x: 0
+      "y": 21
+      height: 10
+      width: 12
+    - visualization_id: Group_6
+      x: 0
+      "y": 31
+      height: 16
+      width: 12
+    group_layouts:
+    - id: Group_1
+      tiles:
+      - visualization_id: Viz_2
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_3
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_4
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_5
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+    - id: Group_2
+      tiles:
+      - visualization_id: Viz_6
+        x: 0
+        "y": 0
+        height: 8
+        width: 6
+      - visualization_id: Viz_8
+        x: 6
+        "y": 0
+        height: 4
+        width: 6
+      - visualization_id: Viz_11
+        x: 6
+        "y": 4
+        height: 4
+        width: 6
+    - id: Group_3
+      tiles:
+      - visualization_id: Viz_7
+        x: 0
+        "y": 0
+        height: 8
+        width: 6
+      - visualization_id: Viz_9
+        x: 6
+        "y": 0
+        height: 4
+        width: 6
+      - visualization_id: Viz_10
+        x: 6
+        "y": 4
+        height: 4
+        width: 6
+    - id: Group_4
+      tiles:
+      - visualization_id: Viz_12
+        x: 0
+        "y": 0
+        height: 8
+        width: 6
+      - visualization_id: Viz_13
+        x: 6
+        "y": 0
+        height: 4
+        width: 6
+      - visualization_id: Viz_14
+        x: 6
+        "y": 4
+        height: 4
+        width: 6
+    - id: Group_5
+      tiles:
+      - visualization_id: Viz_15
+        x: 0
+        "y": 0
+        height: 10
+        width: 4
+      - visualization_id: Viz_16
+        x: 4
+        "y": 0
+        height: 10
+        width: 4
+      - visualization_id: Viz_20
+        x: 8
+        "y": 0
+        height: 5
+        width: 4
+      - visualization_id: Viz_18
+        x: 8
+        "y": 5
+        height: 5
+        width: 4
+    - id: Group_6
+      tiles:
+      - visualization_id: Viz_17
+        x: 0
+        "y": 0
+        height: 8
+        width: 4
+      - visualization_id: Viz_19
+        x: 4
+        "y": 0
+        height: 8
+        width: 4
+      - visualization_id: Viz_21
+        x: 8
+        "y": 0
+        height: 8
+        width: 4
+      - visualization_id: Viz_22
+        x: 0
+        "y": 8
+        height: 8
+        width: 6
+      - visualization_id: Viz_23
+        x: 6
+        "y": 8
+        height: 8
+        width: 6
+  style:
+    style_properties:
+    - name: lb_border_type
+      value: CURVED
+    - name: lb_brand_color
+      value: LBC_C
+    - name: hide_group_title
+      value: "false"
+    - name: hide_group_description
+      value: "false"
+    - name: hide_group_tile_description
+      value: "false"
+    - name: hide_tile_description
+      value: "false"
+    - name: kpi_hero_font_size
+      value: M
+    overrides:
+    - object_id: Viz_1
+      style_properties:
+      - name: tile_brand_color
+        value: TBC_C
+    - object_id: Group_2
+      style_properties:
+      - name: group_brand_color
+        value: GBC_E
+    - object_id: Group_4
+      style_properties:
+      - name: group_brand_color
+        value: GBC_F
+    - object_id: Group_1
+      style_properties:
+      - name: group_brand_color
+        value: GBC_C
+    - object_id: Group_5
+      style_properties:
+      - name: group_brand_color
+        value: GBC_C
+    - object_id: Group_3
+      style_properties:
+      - name: group_brand_color
+        value: GBC_D
+    - object_id: Group_6
+      style_properties:
+      - name: group_brand_color
+        value: GBC_E

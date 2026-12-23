@@ -1,0 +1,181 @@
+obj_id: VCSdemobigliveboard13-7c50a8c3
+liveboard:
+  name: VCS demo big liveboard 13
+  description: Liveboard tracking corporate spend trends and procurement compliance
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: Monthly Spend Amount Trend
+      description: "Total spend by month, last year."
+      tables:
+      - id: Industry Demo - Corporate Finance
+        name: Industry Demo - Corporate Finance
+        obj_id: FinanceDepartment-WIP-063c0087
+      search_query: "[Spend Amount] [Spend Transaction Date].monthly [Spend Transaction Date] = 'last 12 months'"
+      answer_columns:
+      - name: Month(Spend Transaction Date)
+      - name: Total Spend Amount
+        format:
+          category: CURRENCY
+          currencyFormatConfig:
+            locale: USD
+            unit: AUTO
+            decimals: 0.0
+            toSeparateThousands: true
+            removeTrailingZeroes: true
+          isCategoryEditable: true
+      table:
+        table_columns:
+        - column_id: Month(Spend Transaction Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Spend Amount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Spend Transaction Date)
+        - Total Spend Amount
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Month(Spend Transaction Date)\",\"columnProperty\": {}},{\"columnId\": \"Total Spend Amount\",\"columnProperty\": {}}]}"
+      chart:
+        type: ADVANCED_LINE
+        chart_columns:
+        - column_id: Month(Spend Transaction Date)
+        - column_id: Total Spend Amount
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Month(Spend Transaction Date)\",\"columnProperty\": {}},{\"columnId\": \"Total Spend Amount\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"43fd726f-8707-453f-8e86-4b84793aa1ba\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Spend Amount\"],\"isOpposite\": false}},{\"id\": \"0bf0203e-7309-4351-88e5-819577703b29\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Month(Spend Transaction Date)\"]}}]}"
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Month(Spend Transaction Date)
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Total Spend Amount
+            mode: AXIS_DRIVEN
+          - key: slice-with-color
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        viz_style: "{\"overrides\": {\"legend_properties\": {\"show_legend\": false},\"data_label_properties\": {\"all_labels\": true},\"display_properties\": {\"gridline_properties\": {\"x_gridline_enabled\": false,\"y_gridline_enabled\": false}},\"axis_properties\": [{\"linked_columns\": [\"Total Spend Amount\"],\"properties\": {\"is_name_visible\": false,\"is_label_visible\": true}},{\"linked_columns\": [\"Month(Spend Transaction Date)\"],\"properties\": {\"is_name_visible\": false,\"is_label_visible\": true}}],\"column_properties\": [{\"column_id\": \"Total Spend Amount\",\"properties\": {\"color\": \"#4a7fa5\"}}]}}"
+      display_mode: CHART_MODE
+    viz_guid: 926164a6-9bed-4032-95b6-509bdfddcfd6
+    obj_id: MonthlySpendAmountTrend-926164a6
+  - id: Viz_2
+    answer:
+      name: Spend by Compliance Reason
+      description: Total spend grouped by compliance reason.
+      tables:
+      - id: Industry Demo - Corporate Finance
+        name: Industry Demo - Corporate Finance
+        obj_id: FinanceDepartment-WIP-063c0087
+      search_query: "[Spend Amount] [Spend Compliance Reason]"
+      answer_columns:
+      - name: Spend Compliance Reason
+      - name: Total Spend Amount
+      table:
+        table_columns:
+        - column_id: Spend Compliance Reason
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Spend Amount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Spend Compliance Reason
+        - Total Spend Amount
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Spend Compliance Reason\",\"columnProperty\": {}},{\"columnId\": \"Total Spend Amount\",\"columnProperty\": {}}]}"
+      chart:
+        type: ADVANCED_DONUT
+        chart_columns:
+        - column_id: Spend Compliance Reason
+        - column_id: Total Spend Amount
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Spend Compliance Reason\",\"columnProperty\": {}},{\"columnId\": \"Total Spend Amount\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"c2bfc759-a47f-494a-93ef-6c497dd24e82\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Spend Amount\"],\"isOpposite\": false}},{\"id\": \"ddda010e-b9f5-4acc-a4eb-ef1a4f7dcd0c\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Spend Compliance Reason\"]}}]}"
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Spend Compliance Reason
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Total Spend Amount
+            mode: AXIS_DRIVEN
+        viz_style: "{\"overrides\": {\"legend_properties\": {\"color_palette\": {\"colors\": [\"#c8dff0\",\"#a0c4df\",\"#4a7fa5\",\"#2e5f82\",\"#1a3f5c\",\"#b8e0dc\",\"#8ecdc7\",\"#3fa89f\",\"#2a7a73\",\"#165450\",\"#c2d8e8\",\"#92b8d4\",\"#3d6e96\",\"#264f70\",\"#13324a\",\"#b4d9d5\",\"#82c4be\",\"#2e9e96\",\"#1c726b\",\"#0c4a45\",\"#d0e7f2\",\"#aacfe5\",\"#5590b8\",\"#376a90\",\"#1e4a68\",\"#a8d4ce\",\"#78bfba\",\"#279089\",\"#166860\",\"#0a4440\",\"#bdd5e5\",\"#8dbdd5\",\"#3a6a8c\",\"#234d6a\",\"#103244\",\"#9ecfc9\",\"#6bbab4\",\"#1e857e\",\"#105f59\",\"#063e3a\"]}}}}"
+      display_mode: CHART_MODE
+    viz_guid: d2a580d5-7cab-4b2a-a947-598e204f60b4
+    obj_id: SpendbyComplianceReason-d2a580d5
+  - id: Viz_3
+    viz_guid: 3c7173d4-2f54-4a4f-9657-29df455afe33
+    ai_tile:
+      target_agent: insight_code_runner
+      analysis_code: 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
+      template_id: text_long_form
+    obj_id: ai_tile-3c7173d4
+  filters:
+  - column:
+    - Supplier Name
+    is_mandatory: false
+    is_single_value: false
+    display_name: Supplier Name
+  - column:
+    - Spend Transaction Date
+    is_mandatory: false
+    date_filter:
+      type: LAST_N_PERIOD
+      number: 3
+      oper: =
+      date_period: MONTH
+    display_name: Spend Transaction Date
+  layout:
+    tiles:
+    - visualization_id: Viz_1
+      x: 3
+      "y": 0
+      height: 5
+      width: 5
+    - visualization_id: Viz_2
+      x: 8
+      "y": 0
+      height: 5
+      width: 4
+    - visualization_id: Viz_3
+      x: 0
+      "y": 0
+      height: 5
+      width: 3
+  ordered_chips:
+  - name: Supplier Name
+    type: FILTER
+  - name: Spend Transaction Date
+    type: FILTER
+  style:
+    style_properties:
+    - name: lb_border_type
+      value: CURVED
+    - name: lb_brand_color
+      value: LBC_C
+    - name: hide_group_title
+      value: "false"
+    - name: hide_group_description
+      value: "true"
+    - name: hide_group_tile_description
+      value: "false"
+    - name: hide_tile_description
+      value: "true"
+    - name: kpi_hero_font_size
+      value: M
+    overrides:
+    - object_id: Viz_2
+      style_properties:
+      - name: tile_brand_color
+        value: TBC_D
+    - object_id: Viz_1
+      style_properties:
+      - name: tile_brand_color
+        value: TBC_C

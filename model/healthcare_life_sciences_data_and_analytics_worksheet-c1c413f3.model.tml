@@ -1,0 +1,94 @@
+obj_id: healthcare_life_sciences_data_and_analytics_worksheet-c1c413f3
+model:
+  name: healthcare_life_sciences_data_and_analytics_worksheet
+  model_tables:
+  - name: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d
+    obj_id: USERDATA-HealthcareLifeSciences-DataAnalytics-Dashboard-3bb351e1
+  formulas:
+  - id: formula_Date
+    name: Date
+    expr: add_days ( [Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Date] , diff_days ( now ( ) , group_max ( [Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Date] ) ) )
+  columns:
+  - name: Date_raw
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Date
+    properties:
+      column_type: ATTRIBUTE
+      index_type: DONT_INDEX
+      is_hidden: true
+  - name: JOB ID
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::JOB-ID
+    properties:
+      column_type: ATTRIBUTE
+  - name: Pipeline Type
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Pipeline_Type
+    properties:
+      column_type: ATTRIBUTE
+  - name: Team
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Team
+    properties:
+      column_type: ATTRIBUTE
+  - name: Shift
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Shift
+    properties:
+      column_type: ATTRIBUTE
+  - name: Environment
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Environment
+    properties:
+      column_type: ATTRIBUTE
+  - name: Job Success Rate
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Job_Success_Rate
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Data Quality Score
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Data_Quality_Score
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Processing Time Sec
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Processing_Time_Sec
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: SLA Adherence
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::SLA_Adherence
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Error Count
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Error_Count
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Query Latency ms
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Query_Latency_ms
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Pipeline Runs
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Pipeline_Runs
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Data Volume GB
+    column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Data_Volume_GB
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+      index_type: DONT_INDEX
+  - name: Date
+    formula_id: formula_Date
+    properties:
+      column_type: ATTRIBUTE
+  properties:
+    is_bypass_rls: false
+    join_progressive: false
+    spotter_config:
+      is_spotter_enabled: true

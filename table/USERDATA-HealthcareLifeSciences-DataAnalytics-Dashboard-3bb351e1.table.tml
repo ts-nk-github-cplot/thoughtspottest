@@ -1,0 +1,103 @@
+obj_id: USERDATA-HealthcareLifeSciences-DataAnalytics-Dashboard-3bb351e1
+table:
+  name: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d
+  db: FalconUserDataDataBase
+  schema: FalconUserDataSchema
+  db_table: USERDATA-Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d-17213eb4-1bed-4bf7-bcd4-61164a315dd0
+  columns:
+  - name: Date
+    db_column_name: Date
+    properties:
+      column_type: ATTRIBUTE
+      format_pattern: yyyy-MM-dd
+    db_column_properties:
+      data_type: DATE
+  - name: JOB-ID
+    db_column_name: JOB-ID
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: Pipeline_Type
+    db_column_name: Pipeline_Type
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: Team
+    db_column_name: Team
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: Shift
+    db_column_name: Shift
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: Environment
+    db_column_name: Environment
+    properties:
+      column_type: ATTRIBUTE
+    db_column_properties:
+      data_type: VARCHAR
+  - name: Job_Success_Rate
+    db_column_name: Job_Success_Rate
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+    db_column_properties:
+      data_type: DOUBLE
+  - name: Data_Quality_Score
+    db_column_name: Data_Quality_Score
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+    db_column_properties:
+      data_type: DOUBLE
+  - name: Processing_Time_Sec
+    db_column_name: Processing_Time_Sec
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+    db_column_properties:
+      data_type: DOUBLE
+  - name: SLA_Adherence
+    db_column_name: SLA_Adherence
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+    db_column_properties:
+      data_type: DOUBLE
+  - name: Error_Count
+    db_column_name: Error_Count
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+    db_column_properties:
+      data_type: INT64
+  - name: Query_Latency_ms
+    db_column_name: Query_Latency_ms
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+    db_column_properties:
+      data_type: INT64
+  - name: Pipeline_Runs
+    db_column_name: Pipeline_Runs
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+    db_column_properties:
+      data_type: INT64
+  - name: Data_Volume_GB
+    db_column_name: Data_Volume_GB
+    properties:
+      column_type: MEASURE
+      aggregation: SUM
+    db_column_properties:
+      data_type: DOUBLE
+  properties:
+    spotter_config:
+      is_spotter_enabled: true

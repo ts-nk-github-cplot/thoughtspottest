@@ -13,7 +13,7 @@ model:
     column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Environment
     properties:
       column_type: ATTRIBUTE
-  - name: Error Count
+  - name: Errors
     column_id: Healthcare & Life Sciences-Data Analytics-Dashboard-4dc6d25d::Error_Count
     properties:
       column_type: MEASURE

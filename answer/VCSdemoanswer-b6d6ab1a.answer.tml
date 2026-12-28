@@ -5,28 +5,28 @@ answer:
   - id: VCS demo model
     name: VCS demo model
     obj_id: VCSdemomodel-5b2e89c5
-  search_query: "[Error Count] [Team]"
+  search_query: "[Errors] [Team]"
   answer_columns:
   - name: Team
-  - name: Total Error Count
+  - name: Total Errors
   table:
     table_columns:
     - column_id: Team
       headline_aggregation: COUNT_DISTINCT
-    - column_id: Total Error Count
+    - column_id: Total Errors
       headline_aggregation: SUM
     ordered_column_ids:
     - Team
-    - Total Error Count
+    - Total Errors
     client_state: ""
-    client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {}},{\"columnId\": \"Total Error Count\",\"columnProperty\": {}}]}"
+    client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {}},{\"columnId\": \"Total Errors\",\"columnProperty\": {}}]}"
   chart:
     type: ADVANCED_COLUMN
     chart_columns:
     - column_id: Team
-    - column_id: Total Error Count
+    - column_id: Total Errors
     client_state: ""
-    client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {}},{\"columnId\": \"Total Error Count\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"d637080f-353a-4325-8a12-3946a26a2e5e\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Error Count\"],\"isOpposite\": false}},{\"id\": \"f8d11cd1-4407-4bd6-9c45-1f33c0dcb5c6\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Team\"]}}]}"
+    client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {}},{\"columnId\": \"Total Errors\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"d637080f-353a-4325-8a12-3946a26a2e5e\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Errors\"],\"isOpposite\": false}},{\"id\": \"f8d11cd1-4407-4bd6-9c45-1f33c0dcb5c6\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Team\"]}}]}"
     custom_chart_config:
     - key: basic
       dimensions:
@@ -38,7 +38,7 @@ answer:
       - key: y-axis
         axes:
         - type: FLAT
-          column: Total Error Count
+          column: Total Errors
         mode: AXIS_DRIVEN
       - key: slice-with-color
         mode: AXIS_DRIVEN

@@ -1,0 +1,61 @@
+obj_id: VCSdemomodelliveboard-4c069546
+liveboard:
+  name: VCS demo model liveboard
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: Errors by team
+      tables:
+      - id: VCS demo model
+        name: VCS demo model
+        obj_id: VCSdemomodel-5b2e89c5
+      search_query: "[Error Count] [Team]"
+      answer_columns:
+      - name: Team
+      - name: Total Error Count
+      table:
+        table_columns:
+        - column_id: Team
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Error Count
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Team
+        - Total Error Count
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {}},{\"columnId\": \"Total Error Count\",\"columnProperty\": {}}]}"
+      chart:
+        type: ADVANCED_COLUMN
+        chart_columns:
+        - column_id: Team
+        - column_id: Total Error Count
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Team\",\"columnProperty\": {}},{\"columnId\": \"Total Error Count\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"c4f95f83-fac1-4d07-9cf0-053fb5b8a87f\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Error Count\"],\"isOpposite\": false}},{\"id\": \"f562373b-258d-46c2-aded-97ce37351b52\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Team\"]}}]}"
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Team
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Total Error Count
+            mode: AXIS_DRIVEN
+          - key: slice-with-color
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+      display_mode: TABLE_MODE
+    viz_guid: 6651d7a3-3c15-4884-b5c0-cedde6c5d32a
+    obj_id: Errorsbyteam-6651d7a3
+  layout:
+    tiles:
+    - visualization_id: Viz_1
+      x: 0
+      "y": 0
+      height: 8
+      width: 12
